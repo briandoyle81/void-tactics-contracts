@@ -1,5 +1,5 @@
 {
-  "address": "0x9ffB4b06C5705Eab64D04E145fD7c1ED0223E040",
+  "address": "0x7A33724885A530Cf7048fA1BccdB42504D622040",
   "abi": [
     {
       "inputs": [
@@ -2011,12 +2011,12 @@
       "type": "function"
     }
   ],
-  "poolId": "0x4d843f5e8eb82dd1399c03b70a5a6d939cca34fe96a89f0636a2d822f3d6c2a3",
+  "poolId": "0x04212db1b8f572858d2585ba939d47b9e82569d68bc867183db99971bd9ec73c",
   "poolKey": {
     "currency0": "0x0000000000000000000000000000000000000000",
-    "currency1": "0x69531b96061dCDbbBA64782eef9eDfEF3F08d0b3",
+    "currency1": "0xb13B8E596A3a5aEC17ab04063C4686F08F62dFe5",
     "fee": 3000,
     "tickSpacing": 60,
-    "hooks": "0x9ffB4b06C5705Eab64D04E145fD7c1ED0223E040"
+    "hooks": "0x7A33724885A530Cf7048fA1BccdB42504D622040"
   }
 }

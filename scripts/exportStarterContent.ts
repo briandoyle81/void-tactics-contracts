@@ -320,6 +320,30 @@ async function main() {
   const winEffectKeyOf = new Map<string, string>(
     Object.entries(WIN_EFFECT_CONTRACTS).map(([k, name]) => [d.addressOf(name), k]),
   );
+  // The campaign medal's RoguelikeCompletionWinEffect (2026-11-26) isn't a
+  // seed win effect: DeployAndConfig adds it to every ending itself, so it is
+  // left out of `winEffects`. On deployments wired by
+  // scripts/repointMedalToRoguelike.ts it isn't in the journal, so it is also
+  // found through ShatteredHiveMedal.nodeMap().
+  const completionEffects = new Set<string>();
+  try {
+    completionEffects.add(d.addressOf("RoguelikeCompletionWinEffect"));
+  } catch {}
+  try {
+    const medal = {
+      address: d.addressOf("ShatteredHiveMedal"),
+      abi: [
+        {
+          type: "function",
+          name: "nodeMap",
+          stateMutability: "view",
+          inputs: [],
+          outputs: [{ type: "address" }],
+        },
+      ] as Abi,
+    };
+    completionEffects.add(getAddress(await read(medal, "nodeMap")));
+  } catch {}
   const ignoredNodes = new Set(syncState.ignored?.roguelikeNodes ?? []);
   const nodeKeyOf = new Map<bigint, string>([...nodeIds].map(([k, id]) => [id, k]));
   const nodeEntry = new Map<string, any>(rl.nodes.map((n: any) => [n.key, n]));
@@ -346,7 +370,7 @@ async function main() {
     if (kind === "Combat" && want.mapKey === undefined)
       throw new Error(`Node #${id} is on map #${n.mapId}, which has no seed key`);
     const effects: Address[] = await read(nodeMap, "getNodeWinEffects", [id]);
-    const effectKeys = effects.map((a) => {
+    const effectKeys = effects.filter((a) => !completionEffects.has(getAddress(a))).map((a) => {
       const k = winEffectKeyOf.get(getAddress(a));
       if (!k) throw new Error(`Node #${id} has unknown win effect ${a}`);
       return k;

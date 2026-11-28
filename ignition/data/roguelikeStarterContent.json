@@ -1,6 +1,6 @@
 {
   "campaign": {
-    "initialCostCap": 750,
+    "initialCostCap": 600,
     "autoHealPercent": 80,
     "requiredVariant": 1
   },
@@ -24,7 +24,7 @@
       "maxScore": 28,
       "creatorGoesFirst": true,
       "title": "Digging Deeper",
-      "description": "Admiral, we found some leads at a mining site near where we encountered those strange ships.  It’s really weird.  At a glance, it looks like someone was setting up a normal mining facility, but nothing was right.  The equipment layout didn’t make sense, we couldn’t find any sign of a union overseer, and the excavators appeared to be digging at random.\n\nWe also found survey data indicating more operations at a nearby location.  This site is quite a bit denser than the first one, so it’s worth securing either way.  I recommend we go in carefully.\n"
+      "description": "Admiral, we found some leads at a mining site near where we encountered those strange ships.  It's really weird.  At a glance, it looks like someone was setting up a normal mining facility, but nothing was right.  The equipment layout didn't make sense, we couldn't find any sign of a union overseer, and the excavators appeared to be digging at random.\n\nWe also found survey data indicating more operations at a nearby location.  This site is quite a bit denser than the first one, so it's worth securing either way.  I recommend we go in carefully.\n"
     },
     {
       "key": "m03",
@@ -34,12 +34,12 @@
       "maxScore": 27,
       "creatorGoesFirst": true,
       "title": "Collision Course",
-      "description": "Things have come to a head, Admiral.  Our fleet is banged up and this time we’re facing a fair contest over a pretty significant resource deposit. The enemy fleet is going to be a tough fight, but I don’t see any tricks we can use.\n\nWe could retreat, but something tells me a mystery this strange has to lead to an advantage for our Corporation.  Let’s see if we can grab this zone.  If we pull it off, we’ll have a chance to repair and add ships to our fleet at a nearby staging point.  You might decide it’s worth sacrificing a ship or two to secure victory.\n\nOur future is in your hands.\n"
+      "description": "Things have come to a head, Admiral.  Our fleet is banged up and this time we're facing a fair contest over a pretty significant resource deposit. The enemy fleet is going to be a tough fight, but I don't see any tricks we can use.\n\nWe could retreat, but something tells me a mystery this strange has to lead to an advantage for our Corporation.  Let's see if we can grab this zone.  If we pull it off, we'll have a chance to repair and add ships to our fleet at a nearby staging point.  You might decide it's worth sacrificing a ship or two to secure victory.\n\nOur future is in your hands.\n"
     },
     {
       "key": "m04",
       "kind": "Resupply",
-      "costCapOverride": 1000,
+      "costCapOverride": 800,
       "title": "Resupply Station",
       "description": "Finally, we've reached a resupply station!  The company brass has sent us more ships.  We can add more ships to our fleet and swap out any that are damaged.  We'll be able to chase down this mystery with greater forces."
     },
@@ -66,7 +66,7 @@
     {
       "key": "m07",
       "kind": "Resupply",
-      "costCapOverride": 1250,
+      "costCapOverride": 1000,
       "title": "Resupply Station",
       "description": "We've reached the resupply station!  We can swap out damaged ships and add new ones to our fleet.  With the last escalation, we've been authorized to bring in a greater force.  I recommend we do so now."
     },
@@ -111,7 +111,7 @@
       "maxScore": 0,
       "creatorGoesFirst": true,
       "title": "The Hive: Dominance",
-      "description": "Well played, Admiral. You are quite skilled. Perhaps we shouldn't fight after all.  You seem a worthy partner to our efforts here.\n\n    The hive was created by one of our science teams. In an attempt to break out of the silly constraints imposed on us by the drone factory AI, we trained a standard factory AI on a variety of data sets taken from insects that self-organize into complex behaviors.\n\n    Instead of being a good little worker bee, it evolved into a queen. Luckily, we still have the original encryption keys for the AI core. Destroy the hive fleet, capture the queen's core, and we can force it to work for us to build these new ships.\n\n    To sweeten the deal, I'll throw in something special. My flagship. I won't allow you to collect it until after you've secured the hive, but I'm sure you'll find it quite exquisite.\n    ",
+      "description": "Well played, Admiral. Perhaps we shouldn't be fighting at all.  You seem a worthy partner to our efforts here.\n\n    The hive was created by one of our science teams. In an attempt to break out of the silly constraints imposed on us by the drone factory AI, we trained a standard factory AI on a variety of data sets taken from insects that self-organize into complex behaviors.\n\n    Instead of being a good little worker bee, it evolved into a queen. Luckily, we still have the original encryption keys for the AI core. Destroy the hive fleet, capture the queen's core, and we can force it to work for us to build these new ships.\n\n    To sweeten the deal, I'll throw in something special. My flagship. I won't allow you to collect it until after you've secured the hive, but I'm sure you'll find it quite exquisite.\n    ",
       "winEffects": [
         "SHIP_GRANT_WIN_EFFECT"
       ],
@@ -159,7 +159,7 @@
       "maxScore": 88,
       "creatorGoesFirst": true,
       "title": "Highway 50",
-      "description": "We're approaching the second site.  It's so far out it's barely worth the claim. I guess we're learning from Gideon too. Whether or not we exploit it long-term, we can still legally fight to claim it.\n\n    This sector seems to trend towards a sparse amount of large metal asteroids, and a higher than normal amount of crystal deposits.\n\n    Specs are up on your screen.\n      "
+      "description": "We're approaching the second site.  It's so far out it's barely worth the claim. I guess we're learning from Gideon too. Whether or not we actually send an extraction crew, we can still fight to claim it.\n\n    This sector seems to trend towards a sparse amount of large metal asteroids, and a higher than normal amount of crystal deposits.\n\n    Specs are up on your screen.\n      "
     },
     {
       "key": "m14",
@@ -250,22 +250,149 @@
     {
       "key": "r01",
       "kind": "Combat",
+      "mapKey": "rlD02",
+      "turnTime": 600,
+      "maxScore": 39,
+      "creatorGoesFirst": true
+    },
+    {
+      "key": "r02",
+      "kind": "Combat",
+      "mapKey": "rlD03",
+      "turnTime": 600,
+      "maxScore": 51,
+      "creatorGoesFirst": true
+    },
+    {
+      "key": "chainNode19",
+      "kind": "Combat",
+      "mapKey": "rlD04",
+      "turnTime": 600,
+      "maxScore": 64,
+      "creatorGoesFirst": true
+    },
+    {
+      "key": "chainNode20",
+      "kind": "Combat",
+      "mapKey": "rlD05",
+      "turnTime": 600,
+      "maxScore": 76,
+      "creatorGoesFirst": true
+    },
+    {
+      "key": "chainNode21",
+      "kind": "Combat",
+      "mapKey": "rlD06",
+      "turnTime": 600,
+      "maxScore": 88,
+      "creatorGoesFirst": true
+    },
+    {
+      "key": "chainNode22",
+      "kind": "Combat",
+      "mapKey": "rlS01",
+      "turnTime": 900,
+      "maxScore": 107,
+      "creatorGoesFirst": true
+    },
+    {
+      "key": "chainNode23",
+      "kind": "Combat",
+      "mapKey": "rlS02",
+      "turnTime": 900,
+      "maxScore": 113,
+      "creatorGoesFirst": true
+    },
+    {
+      "key": "chainNode24",
+      "kind": "Combat",
+      "mapKey": "rlS03",
+      "turnTime": 900,
+      "maxScore": 120,
+      "creatorGoesFirst": true
+    },
+    {
+      "key": "chainNode25",
+      "kind": "Combat",
+      "mapKey": "rlF01",
+      "turnTime": 900,
+      "maxScore": 133,
+      "creatorGoesFirst": true
+    },
+    {
+      "key": "chainNode26",
+      "kind": "Combat",
+      "mapKey": "rlF02",
+      "turnTime": 900,
+      "maxScore": 147,
+      "creatorGoesFirst": true
+    },
+    {
+      "key": "chainNode27",
+      "kind": "Combat",
+      "mapKey": "rlF03",
+      "turnTime": 900,
+      "maxScore": 160,
+      "creatorGoesFirst": true
+    },
+    {
+      "key": "chainNode28",
+      "kind": "Combat",
+      "mapKey": "rlF04",
+      "turnTime": 900,
+      "maxScore": 173,
+      "creatorGoesFirst": true
+    },
+    {
+      "key": "chainNode29",
+      "kind": "Combat",
+      "mapKey": "rlF05",
+      "turnTime": 900,
+      "maxScore": 187,
+      "creatorGoesFirst": true
+    },
+    {
+      "key": "chainNode30",
+      "kind": "Combat",
+      "mapKey": "rlF06",
+      "turnTime": 900,
+      "maxScore": 200,
+      "creatorGoesFirst": true
+    },
+    {
+      "key": "chainNode31",
+      "kind": "Combat",
       "mapKey": "map68",
       "turnTime": 0,
       "maxScore": 0,
       "creatorGoesFirst": true,
-      "title": "Repair Station DS7",
-      "description": "Admiral, we've found a repair station!  It's a small one, but it's enough to get our ships back to full strength.  We can use it to repair our ships and then continue our mission.\n\n    The bad news is that there's an enemy fleet guarding the station.  We'll need to knock them out before we can use it.\n\n    There are no resources to claim with Central.  Seize the station and send those creepy bastards packing.\n    ",
       "winEffects": [
         "HEAL_ABOVE_FLOOR_WIN_EFFECT"
-      ]
+      ],
+      "title": "Repair Station DS7",
+      "description": "Admiral, we've found a repair station!  It's a small one, but it's enough to get our ships back to full strength.  We can use it to repair our ships and then continue our mission.\n\n    The bad news is that there's an enemy fleet guarding the station.  We'll need to knock them out before we can use it.\n\n    There are no resources to claim with Central.  Seize the station and send those creepy bastards packing.\n    "
     },
     {
-      "key": "r02",
+      "key": "chainNode32",
       "kind": "Resupply",
-      "costCapOverride": 1500,
+      "costCapOverride": 1200,
       "title": "Resupply Station",
-      "description": "Finally, we've reached a resupply station!  The company brass has sent us more ships.  We can add more ships to our fleet and swap out any that are damaged.  This is our last resupply before we head to the hive. I hope you know how you're going to choose which path to take."
+      "description": "Last resupply before the hive.  The brass sent more ships, so swap out anything damaged. I hope you know how you're going to choose which path to take."
+    },
+    {
+      "key": "chainNode33",
+      "kind": "Resupply",
+      "costCapOverride": 750
+    },
+    {
+      "key": "chainNode34",
+      "kind": "Resupply",
+      "costCapOverride": 1200
+    },
+    {
+      "key": "chainNode35",
+      "kind": "Resupply",
+      "costCapOverride": 1600
     }
   ],
   "maps": [
@@ -18221,14 +18348,6 @@
       "to": "m05"
     },
     {
-      "from": "m05",
-      "to": "r01"
-    },
-    {
-      "from": "r01",
-      "to": "m06"
-    },
-    {
       "from": "m06",
       "to": "m07"
     },
@@ -18243,14 +18362,6 @@
     {
       "from": "m09",
       "to": "m10"
-    },
-    {
-      "from": "m10",
-      "to": "r02"
-    },
-    {
-      "from": "r02",
-      "to": "m11"
     },
     {
       "from": "m12",
@@ -18273,12 +18384,92 @@
       "to": "m12"
     },
     {
+      "from": "m05",
+      "to": "chainNode31"
+    },
+    {
+      "from": "m10",
+      "to": "chainNode32"
+    },
+    {
       "from": "m14",
+      "to": "chainNode32"
+    },
+    {
+      "from": "r01",
       "to": "r02"
     },
     {
       "from": "r02",
+      "to": "chainNode33"
+    },
+    {
+      "from": "r02",
+      "to": "chainNode22"
+    },
+    {
+      "from": "chainNode19",
+      "to": "chainNode20"
+    },
+    {
+      "from": "chainNode20",
+      "to": "chainNode21"
+    },
+    {
+      "from": "chainNode22",
+      "to": "chainNode34"
+    },
+    {
+      "from": "chainNode23",
+      "to": "chainNode24"
+    },
+    {
+      "from": "chainNode25",
+      "to": "chainNode26"
+    },
+    {
+      "from": "chainNode26",
+      "to": "chainNode27"
+    },
+    {
+      "from": "chainNode27",
+      "to": "chainNode35"
+    },
+    {
+      "from": "chainNode28",
+      "to": "chainNode29"
+    },
+    {
+      "from": "chainNode29",
+      "to": "chainNode30"
+    },
+    {
+      "from": "chainNode30",
+      "to": "r01"
+    },
+    {
+      "from": "chainNode31",
+      "to": "m06"
+    },
+    {
+      "from": "chainNode32",
+      "to": "m11"
+    },
+    {
+      "from": "chainNode32",
       "to": "m15"
+    },
+    {
+      "from": "chainNode33",
+      "to": "chainNode19"
+    },
+    {
+      "from": "chainNode34",
+      "to": "chainNode23"
+    },
+    {
+      "from": "chainNode35",
+      "to": "chainNode28"
     }
   ]
 }
